@@ -25,6 +25,12 @@ class interval {
         bool surrounds(double t) const {
             return min < t && t < max;
         }
+
+        double clamp(double x) const {
+            if (x < min) return min;
+            if (x > max) return max;
+            return x;
+        }
         
         //Shared preset intervals for "no valid range" and "all real numbers"
         static const interval empty, universe;
