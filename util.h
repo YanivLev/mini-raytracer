@@ -20,7 +20,7 @@ inline double degrees_to_radians(double degrees) {
 inline double random_double() {
     //RAND_MAX is a constant number representing the max output of std::rand()
     //Adding +1 to RAND_MAX ensures that the return is [0, 1)
-    return std::rand() / (RAND_MAX + 1);
+    return std::rand() / (RAND_MAX + 1.0);
 }
 
 inline double random_double(double min, double max) {
